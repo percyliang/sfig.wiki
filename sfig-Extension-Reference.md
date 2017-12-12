@@ -53,7 +53,6 @@
 * `BarGraph(trajectories)` : a bar graph
 * `@.barWidth(~)` : bar width
 * `@.innerBarSpacing(~)` : spacing between bars in a groups
-* `@.outerBarSpacing(~)` : spacing between groups
 * `@.createDataChildren()` : _[override]_
 * `barGraph()` : create a bar graph. Each argument becomes a _trajectory_ (except when it is a **PropertyChanger**)
 
